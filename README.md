@@ -19,10 +19,10 @@
 
 ## 🚀 À propos de moi
 
-- 🔭 Je travaille actuellement sur un **Projet d'équipe**
-- 🌱 J'apprends actuellement **Spring Boot**
+- 🔭 Je travaille actuellement sur un **Projet personnel**
+- 🌱 J'apprends actuellement **Nestjs**
 - 👯 Je cherche à collaborer sur des **projets Open Source**
-- 🤝 Je cherche de l'aide avec **DevOps**
+- 🤝 Je cherche de l'aide avec **Systèmes et réseaux**
 - 👨‍💻 Tous mes projets sont disponibles sur [Mon GitHub](https://github.com/omar-elhadi)
 - 💬 Demandez-moi à propos de **React, JavaScript, Python, Linux et Bash**
 - 📫 Comment me contacter : **omar-elhadi@laplateforme.io**
@@ -30,25 +30,24 @@
 - ⚡ Fait amusant : **J'admire la technologie/le contenu lié à Linux**
 
 ## 🛠️ Langages et Outils
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,python,java,php" alt="Langages de Programmation" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vue,html,css,sass,tailwind,bootstrap" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=react,vue,html,css,sass,tailwind" alt="Frontend" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,laravel,symfony,spring" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,symfony,spring" alt="Backend" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite" alt="Bases de données" />
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,firebase" alt="Bases de données" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,figma" alt="Outils & Plateformes" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,vitest" alt="Outils & Plateformes" />
 </p>
 
 ## 🏆 Projets Phares
@@ -106,14 +105,13 @@ Une application web de chat en temps réel qui propose une messagerie chiffrée 
 
 ```mermaid
 graph LR
-    A[Spring Boot] --> B[Microservices]
-    B --> C[DevOps]
-    C --> D[Cloud Computing]
-    D --> E[Architecture Système]
+    A[Nestjs] --> B[Architecture Système]
+    B --> C[Automatisations-N8N]
+    C --> D[Systèmes Et Réseaux]
 ```
 
-- 🔥 **Actuellement en apprentissage :** Framework Spring Boot et son écosystème
-- 🎯 **Prochains objectifs :** Pratiques DevOps avancées et déploiement cloud
+- 🔥 **Actuellement en apprentissage :** Framework Nestjs et Jest
+- 🎯 **Prochains objectifs :** Pratiques DevOps avancées (Jenkins) et déploiement cloud
 - 💡 **Vision à long terme :** Expertise full-stack avec applications de niveau entreprise
 
 ## 🐧 Passion Linux & Open Source
@@ -140,14 +138,14 @@ graph LR
 
 - **Projets Open Source :** Toujours enthousiaste à l'idée de contribuer à des projets significatifs
 - **Développement d'équipe :** À la recherche d'opportunités de collaboration en développement web
-- **Partage de connaissances :** Heureux d'aider avec React, JavaScript, Python et Linux
+- **Partage de connaissances :** Heureux d'aider avec React, JavaScript, Bash et Linux
 
 ### 💬 Demandez-moi à propos de
 
 - **Frontend :** Écosystème React, JavaScript/TypeScript moderne
-- **Backend :** Frameworks Python, développement Node.js
+- **Backend :** Frameworks Javascript, développement Node.js
 - **Systèmes :** Administration Linux, scripts Bash
-- **Apprentissage :** Parcours Spring Boot et développement Java enterprise
+- **Apprentissage :** Parcours Nestjs
 
 ## 💡 Faits Amusants & Citations
 
